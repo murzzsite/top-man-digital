@@ -39,7 +39,7 @@ p{max-width:66ch}
 .hero{padding:56px 0 88px}
 .hero__grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
 .hero__kicker{font-weight:600;color:var(--ac);font-size:16px;margin-bottom:18px}
-.hero h1{font-size:clamp(32px,4.6vw,58px);font-weight:600;line-height:1.04}
+.hero h1{font-size:clamp(30px,3.9vw,50px);font-weight:600;line-height:1.04}
 .lede{margin-top:22px;font-size:19px;color:var(--text)}
 .hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .hero__note{margin-top:14px;font-size:15px;color:var(--mute)}

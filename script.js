@@ -72,7 +72,11 @@ const TG_LINK = 'https://t.me/AlexeyUt'; // резерв, если форма н
         steps.forEach((l, i) => { l.classList.toggle('on', i === st); l.classList.toggle('done', i < st); });
       }
     };
-    if (reduce) { steps.forEach(l => l.classList.add('on')); apply(0); return; }
+    if (reduce) {
+      apply(0); steps.forEach(l => l.classList.add('on'));
+      steps.forEach((l, i) => { l.style.cursor = 'pointer'; l.addEventListener('click', () => { scan.dataset.step = i; n.textContent = i + 1; }); });
+      return;
+    }
     let tick = false;
     const upd = () => {
       tick = false;
